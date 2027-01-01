@@ -1,0 +1,38 @@
+[
+  {
+    "name": "RedTagDispatch Web Portal",
+    "url": "https://redtagdispatch.com/",
+    "icon": "https://icons.duckduckgo.com/ip3/redtagdispatch.com.ico",
+    "slug": "red-tag-dispatch-web-portal",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 531,
+    "timeDay": 531,
+    "timeWeek": 531,
+    "timeMonth": 531,
+    "timeYear": 531,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "RedTagDispatch Core API & Database",
+    "url": "https://redtagdispatch.com/api/health",
+    "icon": "https://icons.duckduckgo.com/ip3/redtagdispatch.com.ico",
+    "slug": "red-tag-dispatch-core-api-and-database",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 146,
+    "timeDay": 146,
+    "timeWeek": 146,
+    "timeMonth": 146,
+    "timeYear": 146,
+    "dailyMinutesDown": {}
+  }
+]
