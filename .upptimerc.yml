@@ -10,14 +10,16 @@ sites:
       - 200
 
 status-website:
-  baseUrl: /redtagdispatch-status
+  cname: status.redtagdispatch.com
   name: RedTagDispatch Status
   introTitle: "**RedTagDispatch** Live System Status"
   introMessage: Independent off-cloud uptime monitor for RedTagDispatch Web Portal, Core API, and Database.
   navbar:
     - title: Status
-      href: /redtagdispatch-status/
+      href: /
     - title: RedTagDispatch.com
       href: https://redtagdispatch.com
-    - title: Edge Status
-      href: https://status.redtagdispatch.com
+    - title: Edge Monitor
+      href: https://status-pages-edge.begun-daylong-0x.workers.dev/
+    - title: JSON Feed
+      href: https://status-pages-edge.begun-daylong-0x.workers.dev/index.json
